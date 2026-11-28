@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EPG Now/Next</title>
+<title>Personal IPTV + EPG Viewer</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <style>
   :root{
-    /* Colors sampled directly from BuddyChewChew's epg-viewer GitHub repo screenshot (dark theme) */
     --bg:#0d1117;
     --header-bg:#010409;
     --panel:#161b22;
@@ -14,93 +14,113 @@
     --blue:#2f81f7;
     --blue-dim:#1f6feb;
     --green:#3fb950;
-    --green-dim:#2ea043;
     --text:#e6edf3;
     --text-dim:#8b949e;
     --red:#f85149;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-    --mono: ui-monospace, "SFMono-Regular", "SF Mono", Consolas, "Liberation Mono", monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SFMono-Regular","SF Mono",Consolas,"Liberation Mono",monospace;
   }
   *{box-sizing:border-box;}
-  body{margin:0; background:var(--bg); color:var(--text); font-family:var(--sans); font-size:15px; line-height:1.5;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.5;}
   header{
-    padding:22px 24px 18px; border-bottom:1px solid var(--line); background:var(--header-bg);
-    display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    padding:18px 24px;border-bottom:1px solid var(--line);background:var(--header-bg);
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
   }
-  .brand{display:flex; align-items:baseline; gap:12px;}
+  .brand{display:flex;align-items:center;gap:12px;}
   .brand .dot{
-    width:10px;height:10px;border-radius:50%; background:var(--green);
-    box-shadow:0 0 8px var(--green); display:inline-block; animation:blink 2s infinite;
+    width:10px;height:10px;border-radius:50%;background:var(--green);
+    box-shadow:0 0 8px var(--green);display:inline-block;animation:blink 2s infinite;
   }
   @keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
-  h1{font-size:19px; margin:0; letter-spacing:-0.01em; color:var(--text); font-weight:600;}
-  .sub{color:var(--text-dim); font-size:13px; margin-top:2px;}
-  .clock{font-size:14px; color:var(--text-dim); text-align:right; font-family:var(--mono);}
+  h1{font-size:19px;margin:0;color:var(--text);font-weight:600;}
+  .sub{color:var(--text-dim);font-size:13px;margin-top:2px;}
+  .clock{font-size:13px;color:var(--text-dim);text-align:right;font-family:var(--mono);}
   .clock b{color:var(--text);}
 
-  .controls{
-    padding:16px 24px; border-bottom:1px solid var(--line);
-    display:flex; gap:12px; align-items:center; flex-wrap:wrap; background:var(--panel);
+  .urls-bar{
+    padding:10px 24px;border-bottom:1px solid var(--line);background:#0b1018;
+    display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px;
   }
-  .source-label{
-    padding:7px 14px; border:1px solid var(--blue-dim); background:rgba(47,129,247,0.15); color:var(--blue);
-    font-size:13px; border-radius:6px; font-weight:600; white-space:nowrap;
+  .url-pill{
+    display:inline-flex;align-items:center;gap:8px;background:var(--panel);
+    border:1px solid var(--line);border-radius:6px;padding:5px 10px;color:var(--text-dim);
   }
-  input[type="search"]{
-    flex:1; min-width:200px; background:var(--bg); border:1px solid var(--line); color:var(--text);
-    padding:9px 12px; font-family:var(--sans); font-size:14px; border-radius:6px;
+  .url-pill code{color:var(--blue);font-family:var(--mono);font-size:12px;}
+  .btn{
+    background:none;border:1px solid var(--line);color:var(--text-dim);
+    font-size:12px;padding:4px 10px;border-radius:6px;cursor:pointer;font-family:var(--sans);
   }
-  input[type="search"]::placeholder{color:var(--text-dim);}
-  input[type="search"]:focus{outline:2px solid var(--blue); border-color:var(--blue);}
+  .btn:hover{color:var(--blue);border-color:var(--blue-dim);background:rgba(47,129,247,0.1);}
+  .btn.primary{border-color:var(--blue-dim);color:var(--blue);background:rgba(47,129,247,0.12);}
 
-  .statusbar{padding:10px 24px; font-size:13px; color:var(--text-dim); border-bottom:1px solid var(--line); min-height:18px;}
+  .controls{
+    padding:14px 24px;border-bottom:1px solid var(--line);
+    display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--panel);
+  }
+  input[type="search"], select{
+    background:var(--bg);border:1px solid var(--line);color:var(--text);
+    padding:8px 12px;font-family:var(--sans);font-size:14px;border-radius:6px;
+  }
+  input[type="search"]{flex:1;min-width:220px;}
+  select{max-width:240px;}
+  input[type="search"]:focus, select:focus{outline:2px solid var(--blue);border-color:var(--blue);}
+  label.chk{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-dim);cursor:pointer;user-select:none;}
+
+  .statusbar{
+    padding:9px 24px;font-size:13px;color:var(--text-dim);border-bottom:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;
+  }
   .statusbar.err{color:var(--red);}
   .statusbar.ok{color:var(--green);}
 
-  main{padding:0;}
-  table{width:100%; border-collapse:collapse;}
+  table{width:100%;border-collapse:collapse;}
   thead th{
-    position:sticky; top:0; background:var(--panel); text-align:left; padding:10px 14px;
-    font-size:12px; letter-spacing:0.03em; text-transform:uppercase; color:var(--text-dim);
-    border-bottom:1px solid var(--line); cursor:pointer; user-select:none; white-space:nowrap; font-weight:600;
+    position:sticky;top:0;background:var(--panel);text-align:left;padding:10px 14px;
+    font-size:12px;letter-spacing:0.03em;text-transform:uppercase;color:var(--text-dim);
+    border-bottom:1px solid var(--line);cursor:pointer;user-select:none;white-space:nowrap;font-weight:600;
   }
-  thead th:hover{color:var(--blue);}
-  thead th.sorted{color:var(--blue);}
-  tbody td{padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top;}
+  thead th:hover, thead th.sorted{color:var(--blue);}
+  tbody td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;}
   tbody tr:hover{background:rgba(47,129,247,0.06);}
-  .chid{color:var(--blue); font-size:14px; white-space:nowrap; font-family:var(--mono); margin-bottom:8px;}
-  .ch-logo{
-    width:64px; height:64px; object-fit:contain; border-radius:6px;
-    background:var(--bg); border:1px solid var(--line); display:block;
-  }
+  .chid{color:var(--blue);font-size:12px;font-family:var(--mono);margin-bottom:6px;word-break:break-all;max-width:160px;}
+  .ch-logo{width:48px;height:48px;object-fit:contain;border-radius:6px;background:var(--bg);border:1px solid var(--line);display:block;}
   .ch-logo-placeholder{
-    width:64px; height:64px; border-radius:6px; background:var(--bg); border:1px solid var(--line);
-    display:flex; align-items:center; justify-content:center;
-    color:var(--text-dim); font-size:18px; font-weight:600;
+    width:48px;height:48px;border-radius:6px;background:var(--bg);border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;color:var(--text-dim);font-size:15px;font-weight:600;
   }
-  .now-title{color:var(--text); font-weight:600; font-size:15px;}
-  .next-title{color:var(--text-dim); font-size:15px;}
+  .ch-name{font-weight:600;color:var(--text);}
+  .ch-group{font-size:12px;color:var(--text-dim);margin-top:2px;}
+  .now-title{color:var(--text);font-weight:600;font-size:14px;}
+  .next-title{color:var(--text-dim);font-size:14px;}
   .prog-desc{
-    color:var(--text-dim); font-size:13px; margin-top:3px; line-height:1.4;
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
-    max-width:480px;
+    color:var(--text-dim);font-size:12px;margin-top:3px;line-height:1.4;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:440px;
   }
-  .progress-wrap{width:110px; height:5px; background:var(--line); border-radius:3px; overflow:hidden; margin-top:6px;}
-  .progress-bar{height:100%; background:var(--green);}
-  .time-range{font-size:12px; color:var(--text-dim); margin-top:2px;}
-  .copy-btn{
-    background:none; border:1px solid var(--line); color:var(--text-dim);
-    font-size:12px; padding:4px 10px; border-radius:6px; cursor:pointer; font-family:var(--sans);
+  .progress-wrap{width:110px;height:4px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px;}
+  .progress-bar{height:100%;background:var(--green);}
+  .time-range{font-size:11px;color:var(--text-dim);margin-top:2px;}
+  .actions{display:flex;gap:6px;flex-wrap:wrap;}
+  .pager{padding:16px 24px;display:flex;gap:10px;align-items:center;justify-content:center;border-top:1px solid var(--line);}
+  .empty{padding:60px 24px;text-align:center;color:var(--text-dim);font-size:15px;}
+  footer{padding:14px 24px;color:var(--text-dim);font-size:12px;border-top:1px solid var(--line);}
+
+  /* Player modal */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(0,0,0,0.78);display:none;
+    align-items:center;justify-content:center;z-index:1000;padding:16px;
   }
-  .copy-btn:hover{color:var(--blue); border-color:var(--blue-dim); background:rgba(47,129,247,0.1);}
-  .empty{padding:70px 24px; text-align:center; color:var(--text-dim); font-size:15px;}
-  .empty .big{font-size:36px; color:var(--blue); margin-bottom:14px;}
-  .empty code{color:var(--blue); background:var(--panel); padding:3px 8px; border-radius:4px; font-family:var(--mono); font-size:13px;}
-  footer{padding:16px 24px; color:var(--text-dim); font-size:12px; border-top:1px solid var(--line);}
-  footer a{color:var(--blue);}
-  ::-webkit-scrollbar{width:10px; height:10px;}
-  ::-webkit-scrollbar-track{background:var(--bg);}
-  ::-webkit-scrollbar-thumb{background:var(--line); border-radius:5px;}
+  .modal-backdrop.open{display:flex;}
+  .modal{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    width:min(900px,100%);overflow:hidden;
+  }
+  .modal-head{
+    padding:12px 16px;border-bottom:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;gap:10px;
+  }
+  .modal-body{padding:0;background:#000;}
+  video{width:100%;max-height:70vh;display:block;background:#000;}
+  .modal-foot{padding:10px 16px;font-size:12px;color:var(--text-dim);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
 </style>
 </head>
 <body>
@@ -109,59 +129,90 @@
   <div class="brand">
     <span class="dot"></span>
     <div>
-      <h1>EPG Now/Next</h1>
-      <div class="sub">channel IDs + current/next programme — one source at a time, fetched by GitHub Actions</div>
+      <h1>Personal IPTV + EPG Viewer</h1>
+      <div class="sub">Consolidated deduplicated playlist &amp; 24h EPG — auto-updated via GitHub Actions</div>
     </div>
   </div>
   <div class="clock" id="clock">--:--:--</div>
 </header>
 
-<div class="controls">
-  <div class="source-label" id="sourceLabel">No source loaded</div>
-  <input type="search" id="search" placeholder="filter by channel id or name…">
+<div class="urls-bar">
+  <div class="url-pill">
+    <span>Playlist URL:</span>
+    <code id="playlistUrlText">playlist.m3u</code>
+    <button class="btn primary" id="copyPlaylistBtn">Copy</button>
+  </div>
+  <div class="url-pill">
+    <span>EPG URL:</span>
+    <code id="epgUrlText">epg.xml</code>
+    <button class="btn primary" id="copyEpgBtn">Copy</button>
+  </div>
 </div>
 
-<div class="statusbar" id="status">Loading data/epg_data.json…</div>
+<div class="controls">
+  <input type="search" id="search" placeholder="Filter by channel, group, ID, or current show…">
+  <select id="groupFilter"><option value="">All groups</option></select>
+  <label class="chk"><input type="checkbox" id="onlyEpg"> With EPG only</label>
+</div>
 
-<main id="main">
-  <div class="empty"><div class="big">▣</div>Loading…</div>
-</main>
+<div class="statusbar" id="status">
+  <span id="statusText">Loading data/epg_data.json…</span>
+  <span id="countText"></span>
+</div>
 
+<main id="main"><div class="empty">Loading…</div></main>
+<div class="pager" id="pager" style="display:none;"></div>
 <footer id="footer"></footer>
 
+<div class="modal-backdrop" id="playerModal">
+  <div class="modal">
+    <div class="modal-head">
+      <strong id="playerTitle">Channel</strong>
+      <button class="btn" id="closePlayerBtn">Close</button>
+    </div>
+    <div class="modal-body">
+      <video id="videoEl" controls autoplay playsinline></video>
+    </div>
+    <div class="modal-foot">
+      <span id="playerNote">Playing stream… (some streams may block browser CORS and require VLC/TiviMate)</span>
+      <button class="btn primary" id="copyModalUrlBtn">Copy Stream URL</button>
+    </div>
+  </div>
+</div>
+
 <script>
+const PAGE_SIZE = 150;
 let data = null;
-let sortState = { col: "id", dir: 1 };
+let allRows = [];
+let sortState = { col: "group", dir: 1 };
+let currentPage = 1;
+let hlsInstance = null;
+let activeStreamUrl = "";
+
+const baseUrl = window.location.origin + window.location.pathname.replace(/\/[^/]*$/, "");
+document.getElementById("playlistUrlText").textContent = `${baseUrl}/playlist.m3u`;
+document.getElementById("epgUrlText").textContent = `${baseUrl}/epg.xml`;
+
+function wireCopy(btnId, textFn){
+  const btn = document.getElementById(btnId);
+  btn.onclick = () => {
+    navigator.clipboard.writeText(textFn());
+    const orig = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => btn.textContent = orig, 1000);
+  };
+}
+wireCopy("copyPlaylistBtn", () => document.getElementById("playlistUrlText").textContent);
+wireCopy("copyEpgBtn", () => document.getElementById("epgUrlText").textContent);
+wireCopy("copyModalUrlBtn", () => activeStreamUrl);
 
 function fmtClock(){
-  document.getElementById('clock').innerHTML = `<b>${new Date().toLocaleTimeString()}</b> local`;
+  document.getElementById("clock").innerHTML = `<b>${new Date().toLocaleTimeString()}</b> local`;
 }
 setInterval(fmtClock, 1000); fmtClock();
 
-function setStatus(msg, cls){
-  const el = document.getElementById('status');
-  el.textContent = msg;
-  el.className = 'statusbar' + (cls ? ' '+cls : '');
-}
-
 function escapeHtml(s){
-  return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-
-async function loadData(){
-  try{
-    const resp = await fetch('data/epg_data.json?t=' + Date.now(), { cache: 'no-store' });
-    if(!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    data = await resp.json();
-    const genTime = new Date(data.generated_at);
-    const src = data.source || {};
-    document.getElementById('sourceLabel').textContent = src.label || 'EPG Source';
-    setStatus(`Fetched ${genTime.toLocaleString()} by GitHub Actions.`, 'ok');
-    render();
-  } catch(e){
-    setStatus(`Could not load data/epg_data.json: ${e.message}. Has the Action been run yet?`, 'err');
-    console.error(e);
-  }
+  return (s||"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 
 function toDates(entry){
@@ -169,122 +220,214 @@ function toDates(entry){
   return { ...entry, start: new Date(entry.start), stop: new Date(entry.stop) };
 }
 
+async function loadData(){
+  const statusEl = document.getElementById("status");
+  const statusText = document.getElementById("statusText");
+  try{
+    const resp = await fetch("data/epg_data.json?t=" + Date.now(), { cache: "no-store" });
+    if(!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    data = await resp.json();
+    const src = data.source || {};
+    const channels = src.channels || {};
+    const groups = new Set();
+
+    allRows = Object.keys(channels).map(k => {
+      const ch = channels[k];
+      const grp = ch.group || "Uncategorized";
+      groups.add(grp);
+      return {
+        key: k,
+        id: ch.id || k,
+        name: ch.name || k,
+        group: grp,
+        logo: ch.logo || null,
+        url: ch.url || "",
+        current: toDates(ch.current),
+        next: toDates(ch.next),
+      };
+    });
+
+    const sel = document.getElementById("groupFilter");
+    const prev = sel.value;
+    sel.innerHTML = `<option value="">All groups (${groups.size})</option>` +
+      Array.from(groups).sort((a,b)=>a.localeCompare(b)).map(g =>
+        `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`
+      ).join("");
+    if(groups.has(prev)) sel.value = prev;
+
+    const genTime = new Date(data.generated_at);
+    statusText.textContent = `Updated ${genTime.toLocaleString()} — ${allRows.length} channels`;
+    statusEl.className = "statusbar ok";
+    render();
+  } catch(e){
+    statusText.textContent = `Could not load data/epg_data.json: ${e.message}`;
+    statusEl.className = "statusbar err";
+  }
+}
+
 function render(){
-  const main = document.getElementById('main');
-  const footer = document.getElementById('footer');
-  if(!data || !data.source){
-    main.innerHTML = `<div class="empty"><div class="big">▣</div>No data yet — run the GitHub Action with a URL.</div>`;
-    footer.textContent = '';
-    return;
-  }
-  const src = data.source;
-
-  if(src.error){
-    main.innerHTML = `<div class="empty"><div class="big">⚠</div>This source failed to load:<br><code>${escapeHtml(src.error)}</code><br><br>URL: <code>${escapeHtml(src.url)}</code></div>`;
-    footer.textContent = `Source: ${escapeHtml(src.label || '')}`;
+  const main = document.getElementById("main");
+  const pager = document.getElementById("pager");
+  const footer = document.getElementById("footer");
+  const countText = document.getElementById("countText");
+  if(!data || !allRows.length){
+    main.innerHTML = `<div class="empty">No channels loaded yet. Run the GitHub Action to build the playlist &amp; EPG.</div>`;
+    pager.style.display = "none";
     return;
   }
 
-  const q = document.getElementById('search').value.trim().toLowerCase();
-  const channels = src.channels || {};
-  let rows = [];
-  Object.keys(channels).forEach(id=>{
-    const ch = channels[id];
-    const name = ch.name || id;
-    if(q && !id.toLowerCase().includes(q) && !name.toLowerCase().includes(q)) return;
-    rows.push({ id, name, logo: ch.logo || null, current: toDates(ch.current), next: toDates(ch.next) });
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const grp = document.getElementById("groupFilter").value;
+  const onlyEpg = document.getElementById("onlyEpg").checked;
+
+  let rows = allRows.filter(r => {
+    if(grp && r.group !== grp) return false;
+    if(onlyEpg && !r.current && !r.next) return false;
+    if(q){
+      const curTitle = r.current ? r.current.title.toLowerCase() : "";
+      return r.name.toLowerCase().includes(q) ||
+             r.id.toLowerCase().includes(q) ||
+             r.group.toLowerCase().includes(q) ||
+             curTitle.includes(q);
+    }
+    return true;
   });
 
   rows.sort((a,b)=>{
     let av, bv;
-    if(sortState.col === 'id'){ av=a.id.toLowerCase(); bv=b.id.toLowerCase(); }
-    else if(sortState.col === 'name'){ av=a.name.toLowerCase(); bv=b.name.toLowerCase(); }
-    else if(sortState.col === 'now'){ av=a.current?a.current.title.toLowerCase():'\uffff'; bv=b.current?b.current.title.toLowerCase():'\uffff'; }
-    else { av=a.id; bv=b.id; }
-    return av<bv ? -1*sortState.dir : av>bv ? 1*sortState.dir : 0;
+    if(sortState.col === "id"){ av=a.id.toLowerCase(); bv=b.id.toLowerCase(); }
+    else if(sortState.col === "name"){ av=a.name.toLowerCase(); bv=b.name.toLowerCase(); }
+    else if(sortState.col === "group"){ av=a.group.toLowerCase()+"\0"+a.name.toLowerCase(); bv=b.group.toLowerCase()+"\0"+b.name.toLowerCase(); }
+    else if(sortState.col === "now"){ av=a.current?a.current.title.toLowerCase():"\uffff"; bv=b.current?b.current.title.toLowerCase():"\uffff"; }
+    else { av=a.name.toLowerCase(); bv=b.name.toLowerCase(); }
+    return av < bv ? -1*sortState.dir : av > bv ? 1*sortState.dir : 0;
   });
 
-  if(rows.length===0){
-    main.innerHTML = `<div class="empty"><div class="big">∅</div>No channels match "${escapeHtml(q)}".</div>`;
-    footer.textContent = `Source: ${escapeHtml(src.label||'')} — 0 / ${Object.keys(channels).length} channels shown.`;
+  const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+  if(currentPage > totalPages) currentPage = totalPages;
+  const startIdx = (currentPage - 1) * PAGE_SIZE;
+  const pageRows = rows.slice(startIdx, startIdx + PAGE_SIZE);
+  countText.textContent = `Showing ${rows.length} of ${allRows.length} channels`;
+
+  if(!rows.length){
+    main.innerHTML = `<div class="empty">No channels match your filter.</div>`;
+    pager.style.display = "none";
     return;
   }
 
-  const arrow = (col) => sortState.col===col ? (sortState.dir===1?' ▲':' ▼') : '';
-
+  const arrow = col => sortState.col === col ? (sortState.dir === 1 ? " ▲" : " ▼") : "";
   let html = `<table><thead><tr>
-    <th data-col="id" class="${sortState.col==='id'?'sorted':''}">Channel ID${arrow('id')}</th>
-    <th data-col="name" class="${sortState.col==='name'?'sorted':''}">Display Name${arrow('name')}</th>
+    <th data-col="id" class="${sortState.col==='id'?'sorted':''}">Channel${arrow('id')}</th>
+    <th data-col="name" class="${sortState.col==='name'?'sorted':''}">Name / <span data-col="group">Group</span>${arrow('name')}${arrow('group')}</th>
     <th data-col="now" class="${sortState.col==='now'?'sorted':''}">Now Playing${arrow('now')}</th>
     <th>Up Next</th>
-    <th></th>
+    <th>Actions</th>
   </tr></thead><tbody>`;
 
   const now = new Date();
-  rows.forEach(r=>{
+  for(const r of pageRows){
     let nowCell = `<span class="next-title">—</span>`;
     if(r.current){
       const pct = Math.min(100, Math.max(0, ((now - r.current.start) / (r.current.stop - r.current.start)) * 100));
-      const startStr = r.current.start.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
-      const stopStr = r.current.stop.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
-      const descHtml = r.current.desc ? `<div class="prog-desc" title="${escapeHtml(r.current.desc)}">${escapeHtml(r.current.desc)}</div>` : '';
-      nowCell = `
-        <div class="now-title">${escapeHtml(r.current.title)}</div>
-        ${descHtml}
-        <div class="time-range">${startStr} – ${stopStr}</div>
-        <div class="progress-wrap"><div class="progress-bar" style="width:${pct.toFixed(0)}%"></div></div>
-      `;
+      const s1 = r.current.start.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+      const s2 = r.current.stop.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+      const descHtml = r.current.desc ? `<div class="prog-desc" title="${escapeHtml(r.current.desc)}">${escapeHtml(r.current.desc)}</div>` : "";
+      nowCell = `<div class="now-title">${escapeHtml(r.current.title)}</div>${descHtml}<div class="time-range">${s1} – ${s2}</div><div class="progress-wrap"><div class="progress-bar" style="width:${pct.toFixed(0)}%"></div></div>`;
     }
     let nextCell = `<span class="next-title">—</span>`;
     if(r.next){
-      const startStr = r.next.start.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
-      const nextDescHtml = r.next.desc ? `<div class="prog-desc" title="${escapeHtml(r.next.desc)}">${escapeHtml(r.next.desc)}</div>` : '';
-      nextCell = `<div class="next-title">${escapeHtml(r.next.title)}</div>${nextDescHtml}<div class="time-range">${startStr}</div>`;
+      const s1 = r.next.start.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+      const nd = r.next.desc ? `<div class="prog-desc" title="${escapeHtml(r.next.desc)}">${escapeHtml(r.next.desc)}</div>` : "";
+      nextCell = `<div class="next-title">${escapeHtml(r.next.title)}</div>${nd}<div class="time-range">${s1}</div>`;
     }
     const initials = escapeHtml(r.name.slice(0,2).toUpperCase());
     const logoCell = r.logo
       ? `<img class="ch-logo" src="${escapeHtml(r.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;ch-logo-placeholder&quot;>${initials}</div>'">`
       : `<div class="ch-logo-placeholder">${initials}</div>`;
     html += `<tr>
-      <td>
-        <div class="chid">${escapeHtml(r.id)}</div>
-        ${logoCell}
-      </td>
-      <td>${escapeHtml(r.name)}</td>
+      <td><div class="chid">${escapeHtml(r.id)}</div>${logoCell}</td>
+      <td><div class="ch-name">${escapeHtml(r.name)}</div><div class="ch-group">${escapeHtml(r.group)}</div></td>
       <td>${nowCell}</td>
       <td>${nextCell}</td>
-      <td><button class="copy-btn" data-copy="${escapeHtml(r.id)}">copy id</button></td>
+      <td><div class="actions">
+        ${r.url ? `<button class="btn primary play-btn" data-url="${escapeHtml(r.url)}" data-name="${escapeHtml(r.name)}">Watch</button>` : ""}
+        ${r.url ? `<button class="btn copy-btn" data-copy="${escapeHtml(r.url)}">Copy URL</button>` : ""}
+      </div></td>
     </tr>`;
-  });
+  }
   html += `</tbody></table>`;
   main.innerHTML = html;
 
-  main.querySelectorAll('.copy-btn').forEach(btn=>{
-    btn.onclick = ()=>{
+  if(totalPages > 1){
+    pager.style.display = "flex";
+    pager.innerHTML = `
+      <button class="btn" id="prevPage" ${currentPage===1?"disabled":""}>Prev</button>
+      <span style="font-size:13px;color:var(--text-dim);">Page ${currentPage} / ${totalPages}</span>
+      <button class="btn" id="nextPage" ${currentPage===totalPages?"disabled":""}>Next</button>
+    `;
+    document.getElementById("prevPage").onclick = () => { if(currentPage>1){ currentPage--; render(); window.scrollTo(0,0); } };
+    document.getElementById("nextPage").onclick = () => { if(currentPage<totalPages){ currentPage++; render(); window.scrollTo(0,0); } };
+  } else {
+    pager.style.display = "none";
+  }
+
+  main.querySelectorAll(".copy-btn").forEach(btn => {
+    btn.onclick = () => {
       navigator.clipboard.writeText(btn.dataset.copy);
       const orig = btn.textContent;
-      btn.textContent = 'copied!';
-      setTimeout(()=>btn.textContent = orig, 900);
+      btn.textContent = "Copied!";
+      setTimeout(() => btn.textContent = orig, 900);
     };
   });
 
-  main.querySelectorAll('thead th[data-col]').forEach(th=>{
-    th.onclick = ()=>{
+  main.querySelectorAll(".play-btn").forEach(btn => {
+    btn.onclick = () => openPlayer(btn.dataset.name, btn.dataset.url);
+  });
+
+  main.querySelectorAll("thead th[data-col]").forEach(th => {
+    th.onclick = () => {
       const col = th.dataset.col;
-      if(sortState.col===col) sortState.dir *= -1;
+      if(sortState.col === col) sortState.dir *= -1;
       else { sortState.col = col; sortState.dir = 1; }
+      currentPage = 1;
       render();
     };
   });
 
-  footer.innerHTML = `Source: <b>${escapeHtml(src.label||'')}</b> — ${rows.length} / ${Object.keys(channels).length} channels shown. Fetched ${new Date(data.generated_at).toLocaleString()}.`;
+  const st = data.stats || {};
+  footer.textContent = `Channels: ${st.channels ?? allRows.length} | Duplicates removed: ${st.duplicates_removed ?? 0} | EPG channels: ${st.epg_channels ?? 0} | Generated: ${new Date(data.generated_at).toLocaleString()}`;
 }
 
-document.getElementById('search').addEventListener('input', render);
+function openPlayer(name, url){
+  activeStreamUrl = url;
+  document.getElementById("playerTitle").textContent = name;
+  document.getElementById("playerModal").classList.add("open");
+  const video = document.getElementById("videoEl");
+  if(hlsInstance){ hlsInstance.destroy(); hlsInstance = null; }
+  if(window.Hls && Hls.isSupported()){
+    hlsInstance = new Hls();
+    hlsInstance.loadSource(url);
+    hlsInstance.attachMedia(video);
+  } else {
+    video.src = url;
+  }
+}
+
+document.getElementById("closePlayerBtn").onclick = () => {
+  document.getElementById("playerModal").classList.remove("open");
+  const video = document.getElementById("videoEl");
+  video.pause();
+  video.removeAttribute("src");
+  if(hlsInstance){ hlsInstance.destroy(); hlsInstance = null; }
+};
+
+document.getElementById("search").addEventListener("input", () => { currentPage = 1; render(); });
+document.getElementById("groupFilter").addEventListener("change", () => { currentPage = 1; render(); });
+document.getElementById("onlyEpg").addEventListener("change", () => { currentPage = 1; render(); });
 
 loadData();
 setInterval(loadData, 5 * 60 * 1000);
-setInterval(render, 30 * 1000);
+setInterval(render, 60 * 1000);
 </script>
 </body>
 </html>

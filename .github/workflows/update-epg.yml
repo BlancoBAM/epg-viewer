@@ -1,25 +1,25 @@
-name: Fetch EPG (manual)
+name: Update Consolidated IPTV & EPG
 
 on:
+  schedule:
+    - cron: "0 */4 * * *"
   workflow_dispatch:
-    inputs:
-      url:
-        description: "XMLTV URL to fetch (.xml or .xml.gz)"
-        required: true
-        default: "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-      label:
-        description: "Label to show on the page for this source"
-        required: false
-        default: "epg_ripper_ALL_SOURCES1.xml.gz"
+  push:
+    branches:
+      - main
+    paths:
+      - "playlists.txt"
+      - "build_iptv.py"
+      - ".github/workflows/update-epg.yml"
 
 permissions:
   contents: write
 
 jobs:
-  fetch-epg:
+  update-iptv:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -27,17 +27,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch and parse (now + next only, full overwrite)
-        run: |
-          python fetch_epg.py \
-            --url "${{ github.event.inputs.url }}" \
-            --label "${{ github.event.inputs.label }}" \
-            --out data/epg_data.json
+      - name: Consolidate playlists & 24h EPG
+        env:
+          SITE_BASE_URL: https://blancobam.github.io/epg-viewer
+        run: python3 build_iptv.py
 
-      - name: Commit updated data if changed
+      - name: Commit & push updated playlist, EPG, and viewer data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/epg_data.json
-          git diff --staged --quiet || git commit -m "Refresh EPG: ${{ github.event.inputs.label }} ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git add playlist.m3u epg.xml epg.xml.gz data/epg_data.json
+          git diff --staged --quiet || git commit -m "Auto-update IPTV playlist & 24h EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push
