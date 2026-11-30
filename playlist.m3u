@@ -655,8 +655,6 @@ http://23.237.104.106:8080/USA_COOKING/index.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46
 #EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" group-title="Cooking",El Gourmet (1080p)
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-#EXTINF:-1 channel-id="22d9d1cb36e855a2b40ba752313a50d9" tvg-id="22d9d1cb36e855a2b40ba752313a50d9" tvg-chno="3206" tvg-name="FilmRise Food" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/22d9d1cb36e855a2b40ba752313a50d9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158215733_RokuChannel_FilmRiseFood_HUD_Logo_260x147.png" group-title="Cooking",FilmRise Food
-https://jmp2.uk/rok-22d9d1cb36e855a2b40ba752313a50d9.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Cooking",Food Network (United States) (720p)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Cooking",Food Network Latin America (1080p)
@@ -723,8 +721,6 @@ https://jmp2.uk/stvp-US2001109K
 https://jmp2.uk/stvp-US160000159
 #EXTINF:-1 channel-id="US4100035CD" tvg-id="US4100035CD" tvg-chno="1838" tvg-name="Locked Up Abroad" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100035CD_20260421T133643SQUARE.png" group-title="Crime",Locked Up Abroad
 https://jmp2.uk/stvp-US4100035CD
-#EXTINF:-1 channel-id="f2bbfc9566f9519aad982aea41b95f83" tvg-id="f2bbfc9566f9519aad982aea41b95f83" tvg-chno="5030" tvg-name="Misterios sin resolver" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f2bbfc9566f9519aad982aea41b95f83/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673454073290_FilmRise_Misterios_SinResolver_HUDlogo_260x147.png" group-title="Crime",Misterios sin resolver
-https://jmp2.uk/rok-f2bbfc9566f9519aad982aea41b95f83.m3u8
 #EXTINF:-1 channel-id="US1800001D1" tvg-id="US1800001D1" tvg-chno="1813" tvg-name="Murder, She Wrote" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800001D1_20261103T171553SQUARE.png" group-title="Crime",Murder She Wrote
 https://jmp2.uk/stvp-US1800001D1
 #EXTINF:-1 channel-id="US1900005VB" tvg-id="US1900005VB" tvg-chno="1850" tvg-name="Oxygen True Crimes Archive" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900005VB_20260707T035819SQUARE.png" group-title="Crime",Oxygen True Crimes Archive
@@ -964,6 +960,8 @@ https://jmp2.uk/plu-63a084934734f30007457b2c.m3u8
 https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8
 #EXTINF:-1 tvg-id="TotalCrime.ca@CA" tvg-logo="https://images.pluto.tv/channels/62e93b8eb8e02600071f8b1d/colorLogoPNG_1731000193486.png" group-title="Documentary",Total Crime (1080p)
 https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
+#EXTINF:-1 channel-id="aee4056540505e84a2196b4d2263b745" tvg-id="aee4056540505e84a2196b4d2263b745" tvg-chno="2666" tvg-name="TruBlu Crime Channel" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/aee4056540505e84a2196b4d2263b745/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1695170771746_Image_HUD_1_Misael_Caraballo.png" group-title="Documentary",TruBlu Crime Channel
+https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8
 #EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="Documentary;Education;Science",UMSA TVU Internacional (720p)
 https://edge.enhdtv.com/8026/index.m3u8
 #EXTINF:-1 tvg-id="TheNest.us@SD" tvg-logo="https://iili.io/JGqD21e.png" group-title="Documentary;Entertainment",The Nest (1080p)
@@ -1200,6 +1198,8 @@ https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8
 https://jmp2.uk/plu-668c566d08d5490008075948.m3u8
 #EXTINF:-1 channel-id="6a7b7c50307dc8b67b372008" tvg-id="6a7b7c50307dc8b67b372008" tvg-chno="4195" tvg-name="La novia de Estambul" tvg-logo="https://images.pluto.tv/channels/6a7b7c50307dc8b67b372008/colorLogoPNG_1786477846466.png" group-title="En Español",La novia de Estambul
 https://jmp2.uk/plu-6a7b7c50307dc8b67b372008.m3u8
+#EXTINF:-1 channel-id="5f4d882d5233170007ee880e" tvg-id="5f4d882d5233170007ee880e" tvg-chno="4470" tvg-name="Misterios sin resolver" tvg-logo="https://images.pluto.tv/channels/5f4d882d5233170007ee880e/colorLogoPNG.png" group-title="En Español",Misterios sin resolver
+https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8
 #EXTINF:-1 channel-id="5cf96d351652631e36d4331f" tvg-id="5cf96d351652631e36d4331f" tvg-chno="4350" tvg-name="MTV en español" tvg-logo="https://images.pluto.tv/channels/5cf96d351652631e36d4331f/colorLogoPNG-1641928405432.png" group-title="En Español",MTV en español
 https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
 #EXTINF:-1 channel-id="5d3609cd6a6c78d7672f2a81" tvg-id="5d3609cd6a6c78d7672f2a81" tvg-chno="4790" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/5d3609cd6a6c78d7672f2a81/colorLogoPNG_1731834717093.png" group-title="En Español",MTV Flow Latino
@@ -1613,8 +1613,6 @@ https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
 #EXTINF:-1 tvg-id="TVFamille.mq@SD" tvg-logo="https://i.imgur.com/Kbfihk5.png" group-title="Family;Religious",TV Famille (720p)
 https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
-#EXTINF:-1 tvg-id="687450" tvg-logo="https://canvas-lb.tubitv.com/opts/nFlppDwdl5Z3Zg==/336146fe-7a27-4e45-ac1c-b4d57c74ca6c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",25 News KXXV / KRHD
-https://live-manifest.production-public.tubi.io/live/0db2988e-37ba-47a8-9db9-067b4ec49c5f/playlist.m3u8
 #EXTINF:-1 tvg-id="400000096" tvg-logo="https://canvas-lb.tubitv.com/opts/PkGioxw_qoRs4Q==/f96dfd36-d049-4c63-ae07-410f192f18b6/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",A&E Crime 360
 https://live-manifest.production-public.tubi.io/live/520220a7-f8c9-488b-b311-0654a1d3c1b8/playlist.m3u8
 #EXTINF:-1 tvg-id="618762" tvg-logo="https://canvas-lb.tubitv.com/opts/UE7AlcHTNh1JbA==/a3419933-ef7c-435f-a963-10be102b0dcd/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",ABC News Live
@@ -1651,8 +1649,6 @@ https://live-manifest.production-public.tubi.io/live/57a9f9ac-881b-4786-bb9e-772
 https://live-manifest.production-public.tubi.io/live/2d0569a6-6f5c-4d03-b418-3853cf9edc25/playlist.m3u8
 #EXTINF:-1 tvg-id="555124" tvg-logo="https://canvas-lb.tubitv.com/opts/0L_dgCSAw6LQLg==/fde25048-c7d2-4bfb-b744-06755f42d915/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Bloomberg TV+
 https://live-manifest.production-public.tubi.io/live/083318f5-9f96-4a49-a024-591cf14bdb33/playlist.m3u8
-#EXTINF:-1 tvg-id="650246" tvg-logo="https://canvas-lb.tubitv.com/opts/zVb3CsyXl9allw==/2fd3a059-1ded-492f-aa65-96a8e6213f1b/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Boston 25 News (WFXT)
-https://live-manifest.production-public.tubi.io/live/15d004a2-2209-4260-866f-972b9c1c6d6c/playlist.m3u8
 #EXTINF:-1 tvg-id="684164" tvg-logo="https://canvas-lb.tubitv.com/opts/dpt9OiMYmCyhzw==/c5316804-bd82-46f4-81a4-289a8333cd71/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Bounce XL
 https://live-manifest.production-public.tubi.io/live/80fc3952-4bca-490f-8819-96d1427a992c/playlist.m3u8
 #EXTINF:-1 tvg-id="400000062" tvg-logo="https://canvas-lb.tubitv.com/opts/dn78f9-BM_rpCQ==/7d5c01ed-fb34-40c8-8c25-a56895e550f0/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",BritBox Mysteries
@@ -1741,16 +1737,14 @@ https://live-manifest.production-public.tubi.io/live/4c82889c-7b9c-4f06-bc61-8f1
 https://live-manifest.production-public.tubi.io/live/91f6ca76-72da-4f5e-a878-fa913e6daed5/playlist.m3u8
 #EXTINF:-1 tvg-id="671083" tvg-logo="https://canvas-lb.tubitv.com/opts/zLoOXSCJ53buRQ==/cede5a8f-240c-4790-bd37-e1e51583cd0c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Forensic Files
 https://live-manifest.production-public.tubi.io/live/8ebe3ce9-1b31-4a38-be9f-4b55f6b49eaf/playlist.m3u8
-#EXTINF:-1 tvg-id="603163" tvg-logo="https://canvas-lb.tubitv.com/opts/aoHcpw-jgBP1Dw==/fe0aa5de-826a-4acc-96e7-1d8e8f869718/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX 13 Salt Lake
-https://live-manifest.production-public.tubi.io/live/c9016f9d-7a49-4f59-aed5-1f7d7000a21e/playlist.m3u8
-#EXTINF:-1 tvg-id="555118" tvg-logo="https://canvas-lb.tubitv.com/opts/6wedfRuxayjJQQ==/ce338343-c4ac-490a-b715-54f3b46c84ae/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX 2 Detroit
-https://live-manifest.production-public.tubi.io/live/a63bb315-57df-4f8a-8a4b-095620773ebc/playlist.m3u8
-#EXTINF:-1 tvg-id="555115" tvg-logo="https://canvas-lb.tubitv.com/opts/im83lK4Bt61Nwg==/dc6af0ce-9711-4589-8d41-d4b2f8622c47/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX 5 Atlanta
-https://live-manifest.production-public.tubi.io/live/e03f858a-ff1c-4e25-a4d3-b73ded82be70/playlist.m3u8
 #EXTINF:-1 tvg-id="555113" tvg-logo="https://canvas-lb.tubitv.com/opts/A8fiH4ZchoqiTQ==/370368b1-2dcd-4cf7-bc77-703d814e3f5a/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX LOCAL Los Angeles
 https://live-manifest.production-public.tubi.io/live/b54c2aa5-e243-480f-9384-bbf7bcbddaf1/playlist.m3u8
 #EXTINF:-1 tvg-id="555119" tvg-logo="https://canvas-lb.tubitv.com/opts/bKxO2pZFIwBisA==/c6c25ba1-c2fd-4e78-973f-3a220337f694/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX LOCAL New York
 https://live-manifest.production-public.tubi.io/live/7d346182-3c47-4c64-b8d6-cca75b5c8cd7/playlist.m3u8
+#EXTINF:-1 tvg-id="555111" tvg-logo="https://canvas-lb.tubitv.com/opts/TWKr26m0q-5pKw==/f1c7b2b6-a6fc-4170-b184-98eb8d595748/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX LOCAL Phoenix
+https://live-manifest.production-public.tubi.io/live/550174b5-d648-4873-a079-fb603d9f7c3d/playlist.m3u8
+#EXTINF:-1 tvg-id="555107" tvg-logo="https://canvas-lb.tubitv.com/opts/Zr0DzK4YmPx3rw==/169ebadc-ee9a-4c7e-83a3-9f7af89477de/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX LOCAL Seattle
+https://live-manifest.production-public.tubi.io/live/fdd0bcb7-3d02-4e58-ba10-27dba410ab83/playlist.m3u8
 #EXTINF:-1 tvg-id="555121" tvg-logo="https://canvas-lb.tubitv.com/opts/_jvGWcGqFs6DhQ==/8c560c21-a9f7-41c7-82ad-df5674fb9692/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX LOCAL Washington DC
 https://live-manifest.production-public.tubi.io/live/8243cded-cf4c-489a-a5f1-6a2d1b68c3f8/playlist.m3u8
 #EXTINF:-1 tvg-id="555382" tvg-logo="https://canvas-lb.tubitv.com/opts/RL-qLG_anSeyOg==/bbbed8f2-f666-49ad-8288-03f049585e3d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX SOUL
@@ -1761,10 +1755,6 @@ https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1
 https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8
 #EXTINF:-1 tvg-id="628893" tvg-logo="https://canvas-lb.tubitv.com/opts/GnNXSUczAo3hrg==/ac3a8a9b-0068-488b-a5c6-380f373cc446/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX Weather
 https://live-manifest.production-public.tubi.io/live/f1fd1442-62f5-4663-9049-c08c27f6d980/playlist.m3u8
-#EXTINF:-1 tvg-id="721794" tvg-logo="https://canvas-lb.tubitv.com/opts/QH762euSXPz1iA==/c84d610c-2935-45ac-8d83-843a64586faa/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX13 Memphis
-https://live-manifest.production-public.tubi.io/live/606a826d-3760-40ef-b21d-a014f0d1935e/playlist.m3u8
-#EXTINF:-1 tvg-id="721975" tvg-logo="https://canvas-lb.tubitv.com/opts/TFJ2nrVVCnY-_A==/725e3c88-34f1-4cb7-ad88-cbf6b56f6faa/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",FOX23 Tulsa
-https://live-manifest.production-public.tubi.io/live/e5f8753b-01af-4f0f-8f9e-c6ea0aec03be/playlist.m3u8
 #EXTINF:-1 tvg-id="557344" tvg-logo="https://canvas-lb.tubitv.com/opts/ADINZ0CxEk4Nzg==/134cd1d6-d194-49e9-a057-076ea9c0947d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Fubo Sports Network
 https://live-manifest.production-public.tubi.io/live/cfadd98c-b8e5-4150-af1a-aad9487a82ee/playlist.m3u8
 #EXTINF:-1 tvg-id="673411" tvg-logo="https://canvas-lb.tubitv.com/opts/ZiXULUiKSeFNHQ==/6f7f3b3f-a050-4254-82eb-2c705dab77a6/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Game Show Central
@@ -1809,60 +1799,20 @@ https://live-manifest.production-public.tubi.io/live/2fd87230-572e-47ef-8bae-c28
 https://live-manifest.production-public.tubi.io/live/82a813ec-c9e6-4a9d-b967-6f30b7e5f78a/playlist.m3u8
 #EXTINF:-1 tvg-id="400000287" tvg-logo="https://canvas-lb.tubitv.com/opts/WXg--EMARkp8-A==/65c250e3-cda5-4181-b7d2-94be0ae1a88f/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Jubilee
 https://live-manifest.production-public.tubi.io/live/8a2841ab-5bd2-41d1-b93f-ce531ebc5e2a/playlist.m3u8
-#EXTINF:-1 tvg-id="644787" tvg-logo="https://canvas-lb.tubitv.com/opts/AWxb56ox5eXCvw==/2c79ec3a-39b0-41cd-82e3-18b1bacd9eba/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KARE Minneapolis 11
-https://live-manifest.production-public.tubi.io/live/75e65a09-95c6-4657-b97e-e44bdaf0e8ae/playlist.m3u8
 #EXTINF:-1 tvg-id="400000033" tvg-logo="https://canvas-lb.tubitv.com/opts/_oaMTbqkvgy0VA==/4258e598-4722-409b-8e3c-625f800ba9ba/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Kartoon Channel!
 https://live-manifest.production-public.tubi.io/live/ede882c2-43d6-4eca-9351-ea29e84dc217/playlist.m3u8
-#EXTINF:-1 tvg-id="603907" tvg-logo="https://canvas-lb.tubitv.com/opts/riE9GYh_sl5TWg==/14d79fa8-04ea-4a04-9c57-22dca8e2851c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KCCI Very Iowa Des Moines 8
-https://live-manifest.production-public.tubi.io/live/03361ae2-95b5-411f-b0cc-2721486cb734/playlist.m3u8
-#EXTINF:-1 tvg-id="603905" tvg-logo="https://canvas-lb.tubitv.com/opts/vy9pKAa6UDfYcA==/48a1e3e7-1088-44c2-91e4-303d9285b9cb/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KCRA Very Sacramento 3
-https://live-manifest.production-public.tubi.io/live/f1147482-67ba-41fc-89c7-3066450c6504/playlist.m3u8
-#EXTINF:-1 tvg-id="689435" tvg-logo="https://canvas-lb.tubitv.com/opts/0Y6Gij53XzyrDQ==/759fb168-5200-4814-b617-de844824b9a8/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KERO 23 Bakersfield
-https://live-manifest.production-public.tubi.io/live/aa8b50ed-0138-416c-b618-e9fd9ce62e6d/playlist.m3u8
-#EXTINF:-1 tvg-id="586035" tvg-logo="https://canvas-lb.tubitv.com/opts/isuXic7iLnf0Bg==/68e6bca8-e2d7-4615-8a29-531224c606ff/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KETV Very Omaha 7
-https://live-manifest.production-public.tubi.io/live/29389508-7be2-4b32-ab2b-44c64d2d8d3b/playlist.m3u8
 #EXTINF:-1 tvg-id="603170" tvg-logo="https://canvas-lb.tubitv.com/opts/usfnfInlWAt3WA==/29a81952-02f7-4dd9-9aa9-8bb368d1b5c7/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KGTV San Diego ABC10
 https://live-manifest.production-public.tubi.io/live/8583b8e3-d4ff-4cba-8b8e-31cbd5f3d48c/playlist.m3u8
 #EXTINF:-1 tvg-id="689270" tvg-logo="https://canvas-lb.tubitv.com/opts/ynN2O3SllpuI0A==/d60ddc8d-83d2-4392-ab76-e8be5561fdc6/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KGUN 9 Tucson News
 https://live-manifest.production-public.tubi.io/live/2ac95634-f596-4e16-9806-c1e6388c9085/playlist.m3u8
-#EXTINF:-1 tvg-id="646488" tvg-logo="https://canvas-lb.tubitv.com/opts/JD5BWi2TxgSKYA==/5daebc43-cf2c-41d2-b7c4-a39abe0a9cce/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KGW Portland 8
-https://live-manifest.production-public.tubi.io/live/20fd05ab-df7c-442c-8ded-e5bf1819adef/playlist.m3u8
-#EXTINF:-1 tvg-id="603915" tvg-logo="https://canvas-lb.tubitv.com/opts/6OaTlthwvW7Q8g==/b99826e1-4c75-41da-88e0-3fd39d7951fe/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KHBS Very Arkansas 40
-https://live-manifest.production-public.tubi.io/live/151f5651-5002-49b7-b593-1270b9fefe52/playlist.m3u8
-#EXTINF:-1 tvg-id="610472" tvg-logo="https://canvas-lb.tubitv.com/opts/1crcyOAFoOtisA==/452d6a80-53e0-4b00-aa07-ae0fccd17efa/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KHOU Houston 11
-https://live-manifest.production-public.tubi.io/live/f8ea023b-067e-4339-a1f7-7d252863490f/playlist.m3u8
 #EXTINF:-1 tvg-id="644786" tvg-logo="https://canvas-lb.tubitv.com/opts/5DMV71RDP26ObQ==/b2b6d025-79ac-4b66-a34e-486ba4694c94/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KING Seattle 5
 https://live-manifest.production-public.tubi.io/live/287ffc3b-2802-483c-b10a-0a0da4cc6800/playlist.m3u8
-#EXTINF:-1 tvg-id="586032" tvg-logo="https://canvas-lb.tubitv.com/opts/1hEXyTPHIfsTbg==/52f6c1a4-d6df-4ee8-8e4c-b6f409d6ca85/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KMBC Very Kansas City 9
-https://live-manifest.production-public.tubi.io/live/0e3630d2-426d-4ebe-a4c6-c0a367922d29/playlist.m3u8
-#EXTINF:-1 tvg-id="687448" tvg-logo="https://canvas-lb.tubitv.com/opts/CNGMUuU8KsqP8g==/b4f8a8e0-d44c-480c-b6e6-2781bc0f2f69/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KMTV 3 News Omaha
-https://live-manifest.production-public.tubi.io/live/4955ee1f-cb35-4678-a5ee-28a3fa3c8e86/playlist.m3u8
 #EXTINF:-1 tvg-id="603169" tvg-logo="https://canvas-lb.tubitv.com/opts/OFD_TwGsQ0uRMg==/6b95d864-7476-45c3-a0b7-7865dfaf97e6/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KNXV Arizona ABC15
 https://live-manifest.production-public.tubi.io/live/462595d7-4dcc-4676-b548-f85fc1b29abd/playlist.m3u8
 #EXTINF:-1 tvg-id="603911" tvg-logo="https://canvas-lb.tubitv.com/opts/_HFh9DlEqVUCNQ==/204e1438-d8f9-48ab-b48f-3395f0d00574/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KOAT Very New Mexico 7
 https://live-manifest.production-public.tubi.io/live/707fbf11-8f31-471d-aa46-9c0514588e65/playlist.m3u8
-#EXTINF:-1 tvg-id="588301" tvg-logo="https://canvas-lb.tubitv.com/opts/uvrics3i3tTWQA==/6ccfc749-ccf2-45d1-9d36-3dcdbda0560a/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KOCO Very Oklahoma 5
-https://live-manifest.production-public.tubi.io/live/2a4f6135-7915-440e-9623-4999a80bb432/playlist.m3u8
-#EXTINF:-1 tvg-id="685318" tvg-logo="https://canvas-lb.tubitv.com/opts/nqRdzuttp1w8WA==/4b3ea41f-c0a3-45c7-8ad9-9a8b49feb840/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KPAX Missoula
-https://live-manifest.production-public.tubi.io/live/17f65c8b-4b9e-44a5-8af6-285fe6526f39/playlist.m3u8
 #EXTINF:-1 tvg-id="646485" tvg-logo="https://canvas-lb.tubitv.com/opts/AQmHlqD2DW_w9g==/b76eb6a0-df6b-4688-b5f8-de1a2a23430d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KPNX Phoenix 12 News
 https://live-manifest.production-public.tubi.io/live/68c66ccb-444f-46d4-bcbf-37511338b170/playlist.m3u8
-#EXTINF:-1 tvg-id="688740" tvg-logo="https://canvas-lb.tubitv.com/opts/jJR7JxhfTrDveg==/6f832c92-e8da-4e41-aae6-354a4c6fd750/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KRIS6 Corpus Christi
-https://live-manifest.production-public.tubi.io/live/399b01e5-7b96-48c1-b1e1-cd6d88083963/playlist.m3u8
-#EXTINF:-1 tvg-id="687460" tvg-logo="https://canvas-lb.tubitv.com/opts/a2aRjhjsqT6cMQ==/7aa28d6a-6a4b-4ad3-aff7-4c1e4bfc895d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KRTV Great Falls
-https://live-manifest.production-public.tubi.io/live/67c299f5-1dbf-44db-aff8-3a09ec11207f/playlist.m3u8
-#EXTINF:-1 tvg-id="603908" tvg-logo="https://canvas-lb.tubitv.com/opts/fcUfHfBMjp70Lw==/b8f6e518-aea1-4683-b4a1-6124785d87bf/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KSBW Very Monterey 8
-https://live-manifest.production-public.tubi.io/live/264b8144-f7b8-4845-823a-9ad20274a379/playlist.m3u8
-#EXTINF:-1 tvg-id="618768" tvg-logo="https://canvas-lb.tubitv.com/opts/topEvWSkPqV1tw==/ee01f2b8-c200-49dc-9e9d-78328c9a20ec/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KSDK St. Louis 5
-https://live-manifest.production-public.tubi.io/live/25e8b750-e1b1-41e6-92b0-7851bf6e1468/playlist.m3u8
-#EXTINF:-1 tvg-id="603194" tvg-logo="https://canvas-lb.tubitv.com/opts/dBgn4VGR1DW6-g==/331cd8ad-b836-4e3e-b268-834ba7fb6eae/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KSHB Kansas City 41
-https://live-manifest.production-public.tubi.io/live/d4b29fd6-0dcf-4719-9fb1-1b08e509dec4/playlist.m3u8
-#EXTINF:-1 tvg-id="687452" tvg-logo="https://canvas-lb.tubitv.com/opts/b268dvjfVfArng==/16cb1af1-f10b-40c7-ae4a-55749d20c97c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KTNV 13 Action News
-https://live-manifest.production-public.tubi.io/live/322fa896-ba7b-46e7-a1b6-62e3d59cc570/playlist.m3u8
-#EXTINF:-1 tvg-id="618766" tvg-logo="https://canvas-lb.tubitv.com/opts/ke_ornWShTfyaw==/19de8aa2-e268-4204-96a3-5407fe3c6632/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KUSA 9NEWS
-https://live-manifest.production-public.tubi.io/live/9e58873a-95d7-418f-b0c9-a825e26d9454/playlist.m3u8
-#EXTINF:-1 tvg-id="644781" tvg-logo="https://canvas-lb.tubitv.com/opts/3L7TJr0xXaHO9w==/991de5a1-427b-4ed5-a594-8951c59897fc/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",KXTV Sacramento ABC10
-https://live-manifest.production-public.tubi.io/live/5dbca8cd-ea37-4522-92e3-1a9519821c6e/playlist.m3u8
 #EXTINF:-1 tvg-id="400000251" tvg-logo="https://canvas-lb.tubitv.com/opts/BYzaJwTCsR4qOQ==/d4c950c6-5131-47a1-a52b-f0644e28d89a/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Law&Crime
 https://live-manifest.production-public.tubi.io/live/315e77b4-d6b2-410a-85fa-08243751ecc1/playlist.m3u8
 #EXTINF:-1 tvg-id="555127" tvg-logo="https://canvas-lb.tubitv.com/opts/EOd2smJ7jr5xNw==/ab276377-f883-4858-a607-45a3ceaeac04/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",LiveNOW from FOX
@@ -1901,14 +1851,10 @@ https://live-manifest.production-public.tubi.io/live/6aa8d0a3-22b0-450d-9971-196
 https://live-manifest.production-public.tubi.io/live/3404f25c-24bd-4ced-9d72-f2b4d5f63c57/playlist.m3u8
 #EXTINF:-1 tvg-id="400000105" tvg-logo="https://canvas-lb.tubitv.com/opts/WNnMH6qKRZWqEw==/13cb369b-10c8-4017-82f6-3658ff67b899/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Nash Bridges
 https://live-manifest.production-public.tubi.io/live/597417af-5589-4e08-a432-2ac5034e0a71/playlist.m3u8
-#EXTINF:-1 tvg-id="685308" tvg-logo="https://canvas-lb.tubitv.com/opts/YNOACPZJKAYLWg==/cba3a3d4-d2ab-4bdd-bd7b-578af1094204/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",NBC 26 WGBA Green Bay
-https://live-manifest.production-public.tubi.io/live/4b669964-c3dd-445c-abed-fcf174abaa55/playlist.m3u8
 #EXTINF:-1 tvg-id="556174" tvg-logo="https://canvas-lb.tubitv.com/opts/1MnyiPLY889fxg==/dd770066-df10-4187-b8d5-c31d0b9c0a1f/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",NBC News NOW
 https://live-manifest.production-public.tubi.io/live/df3e4d3f-fb37-4cf0-8bdb-ec9035d41d3b/playlist.m3u8
 #EXTINF:-1 tvg-id="557345" tvg-logo="https://canvas-lb.tubitv.com/opts/M-fGOgFir4-mLQ==/08fde41e-4252-484f-8b51-17124415b90c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",News 12 New York
 https://live-manifest.production-public.tubi.io/live/3b3697be-6add-4564-abb1-9358014f2d3a/playlist.m3u8
-#EXTINF:-1 tvg-id="687474" tvg-logo="https://canvas-lb.tubitv.com/opts/iQl7I0aYIMtHQQ==/e425cc6c-e95f-4983-b2a7-fa583f925f78/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",News 3 WTKR Norfolk
-https://live-manifest.production-public.tubi.io/live/8f9c1911-cff9-458c-9a39-81bd602fbf17/playlist.m3u8
 #EXTINF:-1 tvg-id="613761" tvg-logo="https://canvas-lb.tubitv.com/opts/MWTjzbz0C0Irrw==/7bffc557-8e66-4b08-b279-55ece734e19f/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",NFL Channel
 https://live-manifest.production-public.tubi.io/live/79123cfa-756c-4d5e-9f66-26755a4cd5c8/playlist.m3u8
 #EXTINF:-1 tvg-id="400000008" tvg-logo="https://canvas-lb.tubitv.com/opts/8h7HYVpDz2amhw==/085bca04-c806-4a7f-bb0c-d38fe352f3e3/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",NHL
@@ -1929,8 +1875,6 @@ https://live-manifest.production-public.tubi.io/live/29c0f72f-e546-4599-a7d5-ad1
 https://live-manifest.production-public.tubi.io/live/5efa4318-2569-4979-97b9-ad984427ba37/playlist.m3u8
 #EXTINF:-1 tvg-id="400000045" tvg-logo="https://canvas-lb.tubitv.com/opts/MBvtJt_BcDScDg==/3a6b2ab5-d20e-4b25-9231-65bc11c8b3c0/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",PokerGO
 https://live-manifest.production-public.tubi.io/live/66b710ce-f250-41d7-a052-7c4353f5e77d/playlist.m3u8
-#EXTINF:-1 tvg-id="687468" tvg-logo="https://canvas-lb.tubitv.com/opts/xhyI2tX2k51zYA==/3a067014-7789-48eb-a234-da3ee43aae12/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Q2 News Billings
-https://live-manifest.production-public.tubi.io/live/abf5acdc-2147-4e86-90d6-be8a941956d5/playlist.m3u8
 #EXTINF:-1 tvg-id="613762" tvg-logo="https://canvas-lb.tubitv.com/opts/0eZIOEWFj-zM3A==/4bb7bdf1-16ba-4d7c-b077-893f549c4022/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Real Madrid
 https://live-manifest.production-public.tubi.io/live/5cfbe5af-a9c2-45cc-ade9-8e13e39fa2d0/playlist.m3u8
 #EXTINF:-1 tvg-id="641290" tvg-logo="https://canvas-lb.tubitv.com/opts/ugZA0exwfgSpHA==/942bdeac-9411-4562-a78c-5402d04711a7/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",REELZ Famous & Infamous
@@ -2021,50 +1965,20 @@ https://live-manifest.production-public.tubi.io/live/d133d4a2-5013-4630-addf-b67
 https://live-manifest.production-public.tubi.io/live/3c0e97d2-21cc-49dd-a486-c268b0c2b93b/playlist.m3u8
 #EXTINF:-1 tvg-id="680705" tvg-logo="https://canvas-lb.tubitv.com/opts/cMalDW-Z-wT0Nw==/5583c936-6239-4da3-b733-a9aaeebbc2fe/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Wanted: Dead or Alive
 https://live-manifest.production-public.tubi.io/live/f4c47d84-a50e-4053-8fd5-827f2e62a401/playlist.m3u8
-#EXTINF:-1 tvg-id="610468" tvg-logo="https://canvas-lb.tubitv.com/opts/537mhWuTjR1cZQ==/472cb308-736a-40c2-9d33-6d6710db802d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WAPT Very Jackson 16
-https://live-manifest.production-public.tubi.io/live/0c44dc56-2c46-4396-89f9-ec9fe14b5aaf/playlist.m3u8
 #EXTINF:-1 tvg-id="400000294" tvg-logo="https://canvas-lb.tubitv.com/opts/yeAV3-c2XWfYzw==/e9cd4624-20d8-421b-b5ed-282769cf2f57/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Watch AEW
 https://live-manifest.production-public.tubi.io/live/512cbe42-c22e-40c8-90e3-7d62684f51a7/playlist.m3u8
 #EXTINF:-1 tvg-id="400000000" tvg-logo="https://canvas-lb.tubitv.com/opts/URb2SUqoOhNp3Q==/4b2bb660-9424-45c9-ad67-9c7099f60cbf/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Waypoint TV
 https://live-manifest.production-public.tubi.io/live/d419b6d7-3ede-4ca6-9d7c-3f34b039f7ab/playlist.m3u8
 #EXTINF:-1 tvg-id="603906" tvg-logo="https://canvas-lb.tubitv.com/opts/-siY3OmlqWT_qw==/774c9b9e-6011-422f-b77b-8715b998c56d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WBAL Very Baltimore 11
 https://live-manifest.production-public.tubi.io/live/86ece219-b5d8-478c-861a-76f58b9824da/playlist.m3u8
-#EXTINF:-1 tvg-id="618764" tvg-logo="https://canvas-lb.tubitv.com/opts/C-3Otin44uc07g==/6ec69244-f610-4695-bfa5-42cb8f1b7410/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WBNS Columbus 10
-https://live-manifest.production-public.tubi.io/live/ecb5716f-90f2-41e1-a1d1-57f057cbacfe/playlist.m3u8
-#EXTINF:-1 tvg-id="685306" tvg-logo="https://canvas-lb.tubitv.com/opts/HaYxziXixQ0sBg==/8ccb05f8-edf8-48e0-863a-6ced165d53b8/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WCPO 9 Cincinnati
-https://live-manifest.production-public.tubi.io/live/ee8eeb65-970c-41a7-ab5d-b10105a1d075/playlist.m3u8
-#EXTINF:-1 tvg-id="586034" tvg-logo="https://canvas-lb.tubitv.com/opts/cuSwZBMHxBV7Ig==/436e9ae0-a00d-4d29-a387-5929d5561cad/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WDSU Very New Orleans 6
-https://live-manifest.production-public.tubi.io/live/f9d832fd-84a2-4a71-bd14-abd5cb4c507b/playlist.m3u8
 #EXTINF:-1 tvg-id="715945" tvg-logo="https://canvas-lb.tubitv.com/opts/DuU9Cn6o7BqCBg==/2f1fd1c5-7bdc-475f-841f-9a2a9f3ae75b/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Welcome Home
 https://live-manifest.production-public.tubi.io/live/edb986fe-9600-4f83-8b6d-8593986f2f3a/playlist.m3u8
-#EXTINF:-1 tvg-id="603904" tvg-logo="https://canvas-lb.tubitv.com/opts/UlfBN5Zw_XwBsA==/9472475f-b199-47e0-b493-c8e157d17817/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WESH Very Orlando 2
-https://live-manifest.production-public.tubi.io/live/bdd15721-c6a3-46c9-88d3-12b3d3964016/playlist.m3u8
-#EXTINF:-1 tvg-id="578084" tvg-logo="https://canvas-lb.tubitv.com/opts/akCVHuSLZLd3zQ==/21de67c5-13a9-4d90-ac8a-5bdd60c4b402/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WEWS Cleveland News 5
-https://live-manifest.production-public.tubi.io/live/8d23d0bb-aa38-4d7c-ac11-4a98fa858d0c/playlist.m3u8
-#EXTINF:-1 tvg-id="610470" tvg-logo="https://canvas-lb.tubitv.com/opts/2HnLVRH9sngiLQ==/bdc8b906-9dde-4c4a-a587-4014d3e4df38/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WFAA Dallas–Fort Worth 8
-https://live-manifest.production-public.tubi.io/live/afbc0e49-62a8-4a83-bf9d-be1ebdbcdc34/playlist.m3u8
-#EXTINF:-1 tvg-id="618765" tvg-logo="https://canvas-lb.tubitv.com/opts/X5Rc0LSutUJ6GA==/dec6f7c5-0a9a-4299-8fb7-9a634a4598f5/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WFMY Greensboro 2
-https://live-manifest.production-public.tubi.io/live/463137aa-545b-4f06-b2e6-108decd9ebb3/playlist.m3u8
 #EXTINF:-1 tvg-id="603917" tvg-logo="https://canvas-lb.tubitv.com/opts/vFRSpdoQ4vZkWA==/04771d5a-5adf-4e6d-bbdc-d0815e36b5a3/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WGAL Very Lancaster 8
 https://live-manifest.production-public.tubi.io/live/983a4bbf-3ed1-49ff-a577-cf2039c72f4c/playlist.m3u8
 #EXTINF:-1 tvg-id="670603" tvg-logo="https://canvas-lb.tubitv.com/opts/zpmicKsrwms87A==/991109c5-dce1-4eac-a23f-1d4713c52cbf/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Wipeout Xtra
 https://live-manifest.production-public.tubi.io/live/ea70dfb3-0a75-4ca1-9151-476fb43f6230/playlist.m3u8
-#EXTINF:-1 tvg-id="603909" tvg-logo="https://canvas-lb.tubitv.com/opts/G6kaQNdQEQR6Gw==/d25a4008-678e-48a0-be6d-570486eff01f/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WISN Very Milwaukee 12
-https://live-manifest.production-public.tubi.io/live/b7396a2f-d14d-4323-8d56-683227aa0b3e/playlist.m3u8
-#EXTINF:-1 tvg-id="610467" tvg-logo="https://canvas-lb.tubitv.com/opts/m-fuWV9mRILBmQ==/b2ec08ed-9e78-445f-8b49-9323f196a175/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WJCL Very Savannah 22
-https://live-manifest.production-public.tubi.io/live/545c75ea-5049-4499-a485-bef8ffba83ed/playlist.m3u8
-#EXTINF:-1 tvg-id="644788" tvg-logo="https://canvas-lb.tubitv.com/opts/NXg6No5daaMlGA==/03595949-be0e-4c87-9507-c20a8fde242d/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WKYC Cleveland 3
-https://live-manifest.production-public.tubi.io/live/fcd495ae-55ec-4377-a35f-38bb36294a0f/playlist.m3u8
-#EXTINF:-1 tvg-id="603910" tvg-logo="https://canvas-lb.tubitv.com/opts/Ekufi9F1ZosDEw==/a9026a7e-53a2-4a08-89d6-223df62e9d32/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WLKY Very Louisville 32
-https://live-manifest.production-public.tubi.io/live/2a01959a-8c5d-4f3b-961c-e41e2a2f4976/playlist.m3u8
-#EXTINF:-1 tvg-id="591002" tvg-logo="https://canvas-lb.tubitv.com/opts/Zx_fQ8mC2tUfUQ==/15d7ad7d-a1ed-45bd-aa49-fef2d30bac20/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WLWT Very Cincinnati 5
-https://live-manifest.production-public.tubi.io/live/85d765af-75a9-404d-9e4f-1c2dd00cc808/playlist.m3u8
 #EXTINF:-1 tvg-id="692074" tvg-logo="https://canvas-lb.tubitv.com/opts/xXOCG4vzUl16Pg==/1ca1f944-34e3-4735-bf58-27af61762549/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WMAR 2 Baltimore
 https://live-manifest.production-public.tubi.io/live/e6d38135-8231-40dc-8941-35df2190dfc4/playlist.m3u8
-#EXTINF:-1 tvg-id="603918" tvg-logo="https://canvas-lb.tubitv.com/opts/A86zp-VaAK5BBw==/677269c0-5f19-4be5-ab87-7ab451565d5e/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WMOR Very Tampa Bay 32
-https://live-manifest.production-public.tubi.io/live/09109b13-b8ef-4493-a449-adaed1b2ebdd/playlist.m3u8
-#EXTINF:-1 tvg-id="610466" tvg-logo="https://canvas-lb.tubitv.com/opts/jyRBgTtq5TBU_A==/c26080ca-ad78-4448-8d95-355ae515aa13/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WMTW Very Maine 8
-https://live-manifest.production-public.tubi.io/live/d2ebafbd-4e3e-483d-a9ac-c1bc56f8dc95/playlist.m3u8
 #EXTINF:-1 tvg-id="578082" tvg-logo="https://canvas-lb.tubitv.com/opts/y_E66XeOMH3a8Q==/08428b49-8dd0-446e-9b7b-c7aa1c824400/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WMUR Very New Hampshire 9
 https://live-manifest.production-public.tubi.io/live/8852afd3-e359-4e34-a7b0-528fa09d057a/playlist.m3u8
 #EXTINF:-1 tvg-id="692073" tvg-logo="https://canvas-lb.tubitv.com/opts/4d5Ea4ugACCJXg==/4a1d8a18-5086-438b-9298-7381aee4cb83/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Women's Sports Network
@@ -2073,38 +1987,8 @@ https://live-manifest.production-public.tubi.io/live/d4c5e01e-75ff-4e1d-abb1-d24
 https://live-manifest.production-public.tubi.io/live/236f6c6f-2c44-496f-897e-6ea958233674/playlist.m3u8
 #EXTINF:-1 tvg-id="400000093" tvg-logo="https://canvas-lb.tubitv.com/opts/qqJAXtXP7TIolA==/0aa317c5-3f1c-4949-9e48-3f257c8293c4/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",World's Most Evil Killers
 https://live-manifest.production-public.tubi.io/live/8a3bfd19-8982-4a0a-b76c-14d02ea82fad/playlist.m3u8
-#EXTINF:-1 tvg-id="610464" tvg-logo="https://canvas-lb.tubitv.com/opts/BaCHp6IEVLGxUA==/e82506d8-4371-46d2-85bf-447e70bf9ae2/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WPBF Very South Florida 25
-https://live-manifest.production-public.tubi.io/live/98a2c771-3987-4825-b415-c7c44ef47ca2/playlist.m3u8
-#EXTINF:-1 tvg-id="603171" tvg-logo="https://canvas-lb.tubitv.com/opts/kBokOrACL8Ms9w==/78911815-9a05-4a80-ac8e-2b5df4fee511/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WPTV West Palm Beach 5
-https://live-manifest.production-public.tubi.io/live/8e65607a-62b0-408d-84f6-c72cd5246c57/playlist.m3u8
-#EXTINF:-1 tvg-id="610469" tvg-logo="https://canvas-lb.tubitv.com/opts/E9IV0NUegkfnvw==/16077c71-00d2-4dee-95a6-4855f945208c/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WPTZ Very Champlain 5
-https://live-manifest.production-public.tubi.io/live/ffd982c3-aa1c-485f-9390-7020fc2e6194/playlist.m3u8
-#EXTINF:-1 tvg-id="688992" tvg-logo="https://canvas-lb.tubitv.com/opts/rXmNtjT0O2eLWg==/962acff1-2c98-483d-ac76-bb5713c41524/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WSYM FOX 47 News Lansing
-https://live-manifest.production-public.tubi.io/live/24c5b1cc-f892-4a52-bdc3-c62e5f49c4fc/playlist.m3u8
-#EXTINF:-1 tvg-id="578083" tvg-logo="https://canvas-lb.tubitv.com/opts/wn0hd3tUBINiNA==/38a66630-e38f-40ff-8007-8a09b6b0aff8/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WTAE Very Pittsburgh 4
-https://live-manifest.production-public.tubi.io/live/9b615876-c805-4010-b8d2-778f65f7c118/playlist.m3u8
-#EXTINF:-1 tvg-id="623575" tvg-logo="https://canvas-lb.tubitv.com/opts/zJ2CsjZSWOREgA==/a1ece8dd-09cc-4af0-956f-dc924a8bd186/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WTHR Indianapolis 13
-https://live-manifest.production-public.tubi.io/live/fa9d744f-680d-44c9-808d-8c32ab23505e/playlist.m3u8
-#EXTINF:-1 tvg-id="644789" tvg-logo="https://canvas-lb.tubitv.com/opts/hVC-PLH2kLhoaA==/2dcf249c-df07-4ffa-9f7c-3bd6e6fca368/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WTIC Hartford FOX61
-https://live-manifest.production-public.tubi.io/live/79a5c8e0-2b6a-46c0-bcd6-9330cfd9303e/playlist.m3u8
-#EXTINF:-1 tvg-id="603175" tvg-logo="https://canvas-lb.tubitv.com/opts/uvvb7m7c56DaAA==/28292617-fb72-4ad0-bc03-8a31da5c2143/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WTVF Nashville 5
-https://live-manifest.production-public.tubi.io/live/ded400f1-3503-4791-9da0-8274cc26c424/playlist.m3u8
-#EXTINF:-1 tvg-id="687454" tvg-logo="https://canvas-lb.tubitv.com/opts/Fes6mqDt3RlvAw==/358061d0-f749-48e4-9beb-d919ffc57fac/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WTXL Tallahassee
-https://live-manifest.production-public.tubi.io/live/c1214247-118e-4380-b6b3-8792fd964b6f/playlist.m3u8
 #EXTINF:-1 tvg-id="610471" tvg-logo="https://canvas-lb.tubitv.com/opts/vKDPYT9kMVQoOg==/16ed6354-f9fc-4b18-9f64-8c7ce0b786f8/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WUSA DC/MD/VA 9
 https://live-manifest.production-public.tubi.io/live/ab1704f0-7075-4fe7-9263-b25af145e503/playlist.m3u8
-#EXTINF:-1 tvg-id="586036" tvg-logo="https://canvas-lb.tubitv.com/opts/59HIDjmpAdX4WA==/d8582821-b6fa-4698-b188-f9745bc3d9c5/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WVTM Very Alabama 13
-https://live-manifest.production-public.tubi.io/live/39a1822a-7f78-4b44-9a63-a49bbc73acb1/playlist.m3u8
-#EXTINF:-1 tvg-id="618767" tvg-logo="https://canvas-lb.tubitv.com/opts/QxQo9CyJhy48WQ==/a80d1375-0d83-4375-b6ac-a25ea1e51708/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WXIA 11Alive
-https://live-manifest.production-public.tubi.io/live/b0a0128a-6beb-4ca2-9edb-2678338ead09/playlist.m3u8
-#EXTINF:-1 tvg-id="610465" tvg-logo="https://canvas-lb.tubitv.com/opts/SyEQhYwg_M3CPw==/533b0e82-7e1f-4213-8447-867d8a4ce393/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WXII Very Carolina 12
-https://live-manifest.production-public.tubi.io/live/7024f527-09ef-4afa-af9c-a8e518fdc7f9/playlist.m3u8
-#EXTINF:-1 tvg-id="677785" tvg-logo="https://canvas-lb.tubitv.com/opts/CE2AwcjIeOv_Ug==/9c9a4875-7b0a-4775-bddb-74db27263e61/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WXMI FOX 17 West Michigan
-https://live-manifest.production-public.tubi.io/live/a129180a-ba14-48d5-8c62-8bdf07dd1ce9/playlist.m3u8
-#EXTINF:-1 tvg-id="578085" tvg-logo="https://canvas-lb.tubitv.com/opts/yG0WnzS_3bm65Q==/9b136cff-e70a-4a55-9cc4-30b318851cef/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WXYZ Detroit 7 Action News
-https://live-manifest.production-public.tubi.io/live/b2dea570-a954-4520-a9ba-cf02b0aad3b7/playlist.m3u8
-#EXTINF:-1 tvg-id="603914" tvg-logo="https://canvas-lb.tubitv.com/opts/B9WVuUOC1-Ae-Q==/ae1962c4-e4ca-4d39-a640-0ce16a095932/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",WYFF Very S. Carolina 4
-https://live-manifest.production-public.tubi.io/live/d70850c2-b80b-4e67-8f17-dcdcd74e1f4e/playlist.m3u8
 #EXTINF:-1 tvg-id="702892" tvg-logo="https://canvas-lb.tubitv.com/opts/O6w2cPsZ16GUNA==/075f8826-fdc1-4007-aed3-abe290b90ff7/CHgQeDoFMS4xLjlAAQ==" group-title="Fast Tubi",Xplore
 https://live-manifest.production-public.tubi.io/live/f9eae274-e379-4d83-8a2b-bbb4c8f015aa/playlist.m3u8
 #EXTINF:-1 tvg-id="99951323" tvg-name="Cook's Country" tvg-logo="https://image.xumo.com/v1/channels/channel/99951323/168x168.png?type=color_onBlack" group-title="Food",Cook's Country
@@ -4605,12 +4489,8 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951426/hls/playlist.m3u8?includeAss
 https://dbrb49pjoymg4.cloudfront.net/10001/99951431/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951431&ads.xumo_streamId=99951431&ads.channelId=99951431&ads.channelName=FoxMinneapolis&ads.caid=FoxMinneapolis&ads.csid=xumo_web_FoxMinneapolis_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4166&ads.xumo_contentName=FoxMinneapolis&ads.xumo_providerId=4166&ads.xumo_providerName=FoxMinneapolis&ads.asnw=&ads.xumo_channelName=FoxMinneapolis&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=960edebd-57d8-45b4-9472-6df43ff65b3b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="99951424" tvg-name="FOX LOCAL Philadelphia" tvg-logo="https://image.xumo.com/v1/channels/channel/99951424/168x168.png?type=color_onBlack" group-title="Local News",FOX LOCAL Philadelphia
 https://dbrb49pjoymg4.cloudfront.net/10001/99951424/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951424&ads.xumo_streamId=99951424&ads.channelId=99951424&ads.channelName=FoxPhiladelphia&ads.caid=FoxPhiladelphia&ads.csid=xumo_web_FoxPhiladelphia_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4159&ads.xumo_contentName=FoxPhiladelphia&ads.xumo_providerId=4159&ads.xumo_providerName=FoxPhiladelphia&ads.asnw=&ads.xumo_channelName=FoxPhiladelphia&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=b0420590-2738-4ae8-823f-6c69153bcc99&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="99951419" tvg-name="FOX LOCAL Phoenix" tvg-logo="https://image.xumo.com/v1/channels/channel/99951419/168x168.png?type=color_onBlack" group-title="Local News",FOX LOCAL Phoenix
-https://dbrb49pjoymg4.cloudfront.net/10001/99951419/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951419&ads.xumo_streamId=99951419&ads.channelId=99951419&ads.channelName=FoxPhoenix&ads.caid=FoxPhoenix&ads.csid=xumo_web_FoxPhoenix_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4154&ads.xumo_contentName=FoxPhoenix&ads.xumo_providerId=4154&ads.xumo_providerName=FoxPhoenix&ads.asnw=&ads.xumo_channelName=FoxPhoenix&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=fa4d7815-84ba-4db4-96a0-bb5eac1a1a70&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="99951422" tvg-name="FOX LOCAL San Francisco" tvg-logo="https://image.xumo.com/v1/channels/channel/99951422/168x168.png?type=color_onBlack" group-title="Local News",FOX LOCAL San Francisco
 https://dbrb49pjoymg4.cloudfront.net/10001/99951422/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951422&ads.xumo_streamId=99951422&ads.channelId=99951422&ads.channelName=FoxSanFrancisco&ads.caid=FoxSanFrancisco&ads.csid=xumo_web_FoxSanFrancisco_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4157&ads.xumo_contentName=FoxSanFrancisco&ads.xumo_providerId=4157&ads.xumo_providerName=FoxSanFrancisco&ads.asnw=&ads.xumo_channelName=FoxSanFrancisco&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c0d1d844-b471-4e71-a6ef-3381ad3a62a1&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="99951417" tvg-name="FOX LOCAL Seattle" tvg-logo="https://image.xumo.com/v1/channels/channel/99951417/168x168.png?type=color_onBlack" group-title="Local News",FOX LOCAL Seattle
-https://dbrb49pjoymg4.cloudfront.net/10001/99951417/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951417&ads.xumo_streamId=99951417&ads.channelId=99951417&ads.channelName=FoxSeattle&ads.caid=FoxSeattle&ads.csid=xumo_web_FoxSeattle_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4151&ads.xumo_contentName=FoxSeattle&ads.xumo_providerId=4151&ads.xumo_providerName=FoxSeattle&ads.asnw=&ads.xumo_channelName=FoxSeattle&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=f35edb46-d43d-4725-8655-662de8367c31&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 channel-id="632b619c8d2a6c0007ff534e" tvg-id="632b619c8d2a6c0007ff534e" tvg-chno="5240" tvg-name="KIRO Seattle" tvg-logo="https://images.pluto.tv/channels/632b619c8d2a6c0007ff534e/colorLogoPNG.png" group-title="Local News",KIRO Seattle
 https://jmp2.uk/plu-632b619c8d2a6c0007ff534e.m3u8
 #EXTINF:-1 channel-id="65790cda6e4f6a0008768764" tvg-id="65790cda6e4f6a0008768764" tvg-chno="5152" tvg-name="NBC Los Angeles News" tvg-logo="https://images.pluto.tv/channels/65790cda6e4f6a0008768764/colorLogoPNG.png" group-title="Local News",NBC Los Angeles News
@@ -7263,8 +7143,6 @@ https://jmp2.uk/rok-e2e10d08139b56aba73a448f5555b6fd.m3u8
 https://jmp2.uk/rok-067e6b6fa36352ad8984a8d97c9a39d4.m3u8
 #EXTINF:-1 channel-id="d6f71998860459eca1bed73db5988330" tvg-id="d6f71998860459eca1bed73db5988330" tvg-chno="1316" tvg-name="FilmRise Free Movies" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d6f71998860459eca1bed73db5988330/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001381678_RokuChannel_FilmRiseFreeMovies_HUD_Logo_260x147.png" group-title="TV & Entertainment",FilmRise Free Movies
 https://jmp2.uk/rok-d6f71998860459eca1bed73db5988330.m3u8
-#EXTINF:-1 channel-id="5b4b59af18ff5686916ef5eb3574de46" tvg-id="5b4b59af18ff5686916ef5eb3574de46" tvg-chno="5078" tvg-name="FilmRise Películas Gratis" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5b4b59af18ff5686916ef5eb3574de46/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158247861_RokuChannel_FilmRisePeliculasGratis_HUD_Logo_260x147.png" group-title="TV & Entertainment",FilmRise Películas Gratis
-https://jmp2.uk/rok-5b4b59af18ff5686916ef5eb3574de46.m3u8
 #EXTINF:-1 channel-id="4010582bb66b58a69151a4f552de0823" tvg-id="4010582bb66b58a69151a4f552de0823" tvg-chno="5021" tvg-name="FilmRise Series Gratis" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4010582bb66b58a69151a4f552de0823/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772664425410_RokuChannel_FilmRiseSeriesGratis_HUD_Logo_260x147.png" group-title="TV & Entertainment",FilmRise Series Gratis
 https://jmp2.uk/rok-4010582bb66b58a69151a4f552de0823.m3u8
 #EXTINF:-1 channel-id="59d2dbddc997559bb7b689a7c887cba4" tvg-id="59d2dbddc997559bb7b689a7c887cba4" tvg-chno="5082" tvg-name="FreeTV Sureño" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/59d2dbddc997559bb7b689a7c887cba4/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1707769538137_FreeTVSureno260x147.png" group-title="TV & Entertainment",FreeTV Sureño
@@ -7297,6 +7175,8 @@ https://jmp2.uk/rok-93f5a4f02ad22cf28104ffc6726e9e82.m3u8
 https://jmp2.uk/rok-f04f8db430242735a3270d72f0091a73.m3u8
 #EXTINF:-1 channel-id="b55fbe1ff60e55a688fdaa35dd790083" tvg-id="b55fbe1ff60e55a688fdaa35dd790083" tvg-chno="5068" tvg-name="Novelísima" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b55fbe1ff60e55a688fdaa35dd790083/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694639520137_1662507545593_RC_Novelisima_HUD_logo_260x147.png" group-title="TV & Entertainment",Novelísima
 https://jmp2.uk/rok-b55fbe1ff60e55a688fdaa35dd790083.m3u8
+#EXTINF:-1 channel-id="ce8a61a75e94b71f52ad51ed92b1ec65" tvg-id="ce8a61a75e94b71f52ad51ed92b1ec65" tvg-chno="4901" tvg-name="Paternity Court" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ce8a61a75e94b71f52ad51ed92b1ec65/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749753178405_PaternityCourt_HUDLogo_Centered_260x147.png" group-title="TV & Entertainment",Paternity Court
+https://jmp2.uk/rok-ce8a61a75e94b71f52ad51ed92b1ec65.m3u8
 #EXTINF:-1 channel-id="395e5ab16c63e8c58af0680395af35a6" tvg-id="395e5ab16c63e8c58af0680395af35a6" tvg-chno="4362" tvg-name="Penn & Teller: Fool Us" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/395e5ab16c63e8c58af0680395af35a6/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783457535885_penn_teller_fool_us_logo_hud.png" group-title="TV & Entertainment",Penn & Teller: Fool Us
 https://jmp2.uk/rok-395e5ab16c63e8c58af0680395af35a6.m3u8
 #EXTINF:-1 channel-id="02aa7b1a311bf3dde1883ea9b1fc9ee5" tvg-id="02aa7b1a311bf3dde1883ea9b1fc9ee5" tvg-chno="5093" tvg-name="Real America's Voice en Español" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/02aa7b1a311bf3dde1883ea9b1fc9ee5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783652270212_Info_Hud_260x147_efefef.png" group-title="TV & Entertainment",Real America's Voice en Español
@@ -7339,8 +7219,6 @@ https://jmp2.uk/rok-1d889b474b205fe385a2c552aa909b94.m3u8
 https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8
 #EXTINF:-1 channel-id="6c1c4deca59efc32a30d32244eafffac" tvg-id="6c1c4deca59efc32a30d32244eafffac" tvg-chno="5122" tvg-name="Zona Investigación" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/6c1c4deca59efc32a30d32244eafffac/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790373300922_ZI_monochromatic_HUD-260x147.png" group-title="TV & Entertainment",Zona Investigación
 https://jmp2.uk/rok-6c1c4deca59efc32a30d32244eafffac.m3u8
-#EXTINF:-1 channel-id="427be38e736e5c6e92bd1cec086e941a" tvg-id="427be38e736e5c6e92bd1cec086e941a" tvg-chno="5050" tvg-name="ÚNICA TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/427be38e736e5c6e92bd1cec086e941a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1763491674042_LOGO_uNICATV-HUD-HORIZONTALefefef.png" group-title="TV & Entertainment",ÚNICA TV
-https://jmp2.uk/rok-427be38e736e5c6e92bd1cec086e941a.m3u8
 #EXTINF:-1 tvg-id="airy-549" tvg-name="30A TV" tvg-logo="" group-title="TV Shows",30A TV
 https://30a-tv.com/feeds/airytv/30atv.m3u8
 #EXTINF:-1 tvg-id="airy-631" tvg-name="Best of Times" tvg-logo="" group-title="TV Shows",Best of Times
@@ -10742,6 +10620,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68db6bc5475a
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae57ff/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-67cbd3318fe3ca436b8b0496" tvg-id="6a1610bebdf296985fd95603-67cbd3318fe3ca436b8b0496" tvg-chno="" tvg-name="FilmRise Music" tvg-logo="https://provider-static.plex.tv/epg/cms/production/493ff5ec-3bb1-466b-bc61-8dc7013f8cb0/FilmRise_Music_1500x1000_logo_light.png" group-title="United States",FilmRise Music
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67cbd3318fe3ca436b8b0496/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae57fc" tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae57fc" tvg-chno="" tvg-name="FilmRise Películas Gratis" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b1cbc30f-5888-431f-b2c2-2ac4fb59fae3/FilmRise_PeliculasGratis_1500x1000_logo_light.png" group-title="United States",FilmRise Películas Gratis
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae57fc/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae580d" tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae580d" tvg-chno="" tvg-name="FilmRise Sci-Fi" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c7722363-8b90-4f9b-a037-5306a5d194c8/FilmRise_SciFi_1500x1000_Light_Logo.png" group-title="United States",FilmRise Sci-Fi
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae580d/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-62f15810a3ffe928ef806c75" tvg-id="6a1610bebdf296985fd95603-62f15810a3ffe928ef806c75" tvg-chno="" tvg-name="Flashback 70s" tvg-logo="https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png" group-title="United States",Flashback 70s
@@ -10952,8 +10832,6 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-629e522ed1bc
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-646c0dfbfb58444e4e1e262d/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-65e87f35335524a69e8e0ce0" tvg-id="6a1610bebdf296985fd95603-65e87f35335524a69e8e0ce0" tvg-chno="" tvg-name="Paranormal Files" tvg-logo="https://provider-static.plex.tv/epg/cms/production/81768ac4-efec-40b6-9b27-1140f7a0ccf0/Paranormal4f0624f276e0ec4283e7940c80fc70feRDXWHITE.png" group-title="United States",Paranormal Files
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65e87f35335524a69e8e0ce0/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6876f82754325376973fd316" tvg-id="6a1610bebdf296985fd95603-6876f82754325376973fd316" tvg-chno="" tvg-name="Paternity Court" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4108fe4-e876-41a3-904d-39148f3e2e30/PaternityCourt_logo_dark_-_Carl_HoffelderRDX.png" group-title="United States",Paternity Court
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f82754325376973fd316/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-65fb337f00433c8a0799ce98" tvg-id="6a1610bebdf296985fd95603-65fb337f00433c8a0799ce98" tvg-chno="" tvg-name="PBS Retro" tvg-logo="https://provider-static.plex.tv/epg/cms/production/25055f8d-39da-447f-95d9-da91fb1ce2f9/PBS_Retro_Dark_Logo_1500x1000_-_Antonio_de_la_Torre__Tony_.png" group-title="United States",PBS Retro
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65fb337f00433c8a0799ce98/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-67db3546d66f778a752f7eaa" tvg-id="6a1610bebdf296985fd95603-67db3546d66f778a752f7eaa" tvg-chno="" tvg-name="PeliMex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fc750061-c748-4016-83e0-9f56a40a493c/Pelimex_red_logo_RDXC2.png" group-title="United States",PeliMex
